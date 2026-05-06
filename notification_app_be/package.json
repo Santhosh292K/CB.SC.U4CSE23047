@@ -1,0 +1,28 @@
+{
+    "name": "notification-app-be",
+    "version": "1.0.0",
+    "description": "Express + SQLite backend for campus notification platform",
+    "main": "dist/server.js",
+    "scripts": {
+        "dev": "ts-node server.ts",
+        "build": "tsc",
+        "priority": "npx ts-node priority_inbox.ts",
+        "start": "node dist/server.js"
+    },
+    "dependencies": {
+        "axios": "^1.16.0",
+        "better-sqlite3": "^9.4.3",
+        "cors": "^2.8.6",
+        "dotenv": "^16.6.1",
+        "express": "^4.22.1",
+        "logging-middleware": "file:../logging_middleware"
+    },
+    "devDependencies": {
+        "@types/better-sqlite3": "^7.6.8",
+        "@types/cors": "^2.8.17",
+        "@types/express": "^4.17.21",
+        "@types/node": "^20.11.0",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.3.3"
+    }
+}
